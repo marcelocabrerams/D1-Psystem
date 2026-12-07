@@ -1,0 +1,15 @@
+user_data/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.mp4
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.zip
+.DS_Store
